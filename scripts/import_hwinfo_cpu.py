@@ -32,6 +32,7 @@ def _find_first_matching_column(columns: list[str], patterns: list[str]) -> str 
                 return col
     return None
 
+# TODO: FIX IMPORTAÇÃO DO CSV
 def _read_hwinfo_csv(csv_path: Path) -> pd.DataFrame:
     try:
         return pd.read_csv(csv_path, sep=None, engine="python", encoding="cp1252", on_bad_lines="skip")
