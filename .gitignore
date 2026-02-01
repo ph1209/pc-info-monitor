@@ -1,0 +1,63 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# =========================
+# Project data (runtime)
+# =========================
+# Banco SQLite
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Estado de importação
+data/state.json
+
+# =========================
+# HWiNFO logs
+# =========================
+hwinfo/*.csv
+hwinfo/*.log
+
+# =========================
+# Outputs / gráficos
+# =========================
+output/
+*.png
+*.jpg
+*.jpeg
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Misc
+# =========================
+*.tmp
+*.bak
+*.swp
